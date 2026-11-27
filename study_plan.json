@@ -1,0 +1,202 @@
+{
+  "user": "Jagruti",
+  "subjects": [
+    "Mathematics",
+    "Science",
+    "CompSci"
+  ],
+  "days": 7,
+  "hours": 7.0,
+  "start": "2026-11-22",
+  "tasks": [
+    {
+      "id": "0-Mathematics",
+      "day": 1,
+      "date": "2026-11-22",
+      "subject": "Mathematics",
+      "topic": "Linear Equations",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "0-Science",
+      "day": 1,
+      "date": "2026-11-22",
+      "subject": "Science",
+      "topic": "Motion & Force",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "0-CompSci",
+      "day": 1,
+      "date": "2026-11-22",
+      "subject": "CompSci",
+      "topic": "Python Basics",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "1-Mathematics",
+      "day": 2,
+      "date": "2026-11-23",
+      "subject": "Mathematics",
+      "topic": "Quadratic Formula",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "1-Science",
+      "day": 2,
+      "date": "2026-11-23",
+      "subject": "Science",
+      "topic": "Matter & Atoms",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "1-CompSci",
+      "day": 2,
+      "date": "2026-11-23",
+      "subject": "CompSci",
+      "topic": "Loops & Functions",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "2-Mathematics",
+      "day": 3,
+      "date": "2026-11-24",
+      "subject": "Mathematics",
+      "topic": "Polynomials",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "2-Science",
+      "day": 3,
+      "date": "2026-11-24",
+      "subject": "Science",
+      "topic": "Chemical Reactions",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "2-CompSci",
+      "day": 3,
+      "date": "2026-11-24",
+      "subject": "CompSci",
+      "topic": "Data Structures",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "3-Mathematics",
+      "day": 4,
+      "date": "2026-11-25",
+      "subject": "Mathematics",
+      "topic": "Trigonometry",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "3-Science",
+      "day": 4,
+      "date": "2026-11-25",
+      "subject": "Science",
+      "topic": "Electricity",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "3-CompSci",
+      "day": 4,
+      "date": "2026-11-25",
+      "subject": "CompSci",
+      "topic": "OOP Concepts",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "4-Mathematics",
+      "day": 5,
+      "date": "2026-11-26",
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "4-Science",
+      "day": 5,
+      "date": "2026-11-26",
+      "subject": "Science",
+      "topic": "Cells & Life Processes",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "4-CompSci",
+      "day": 5,
+      "date": "2026-11-26",
+      "subject": "CompSci",
+      "topic": "Databases & SQL",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "5-Mathematics",
+      "day": 6,
+      "date": "2026-11-27",
+      "subject": "Mathematics",
+      "topic": "Probability & Statistics",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "5-Science",
+      "day": 6,
+      "date": "2026-11-27",
+      "subject": "Science",
+      "topic": "Energy & Waves",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "5-CompSci",
+      "day": 6,
+      "date": "2026-11-27",
+      "subject": "CompSci",
+      "topic": "Algorithms",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "6-Mathematics",
+      "day": 7,
+      "date": "2026-11-28",
+      "subject": "Mathematics",
+      "topic": "Full Revision + Mock Test",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "6-Science",
+      "day": 7,
+      "date": "2026-11-28",
+      "subject": "Science",
+      "topic": "Full Revision + Mock Test",
+      "hours": 2.25,
+      "done": false
+    },
+    {
+      "id": "6-CompSci",
+      "day": 7,
+      "date": "2026-11-28",
+      "subject": "CompSci",
+      "topic": "Full Revision + Mock Test",
+      "hours": 2.25,
+      "done": false
+    }
+  ]
+}
